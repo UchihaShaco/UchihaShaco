@@ -14,8 +14,8 @@
 <g class="rise">
 <text class="mono" x="18" y="30" fill="#d9a441" font-size="9.5" letter-spacing="2.5">CLIENT WORK</text>
 <text class="sans" x="18" y="58" fill="#ece7d9" font-size="16.5" font-weight="700">Point-of-sale PWA</text>
-<text class="mono" x="18" y="82" fill="#8fa3bd" font-size="10.5">offline-first · barcode scanning</text>
-<text class="mono" x="18" y="98" fill="#8fa3bd" font-size="10.5">bilingual EN/AR · receipts</text>
+<text class="mono" x="18" y="82" fill="#8fa3bd" font-size="10.5">offline sales · barcode scanning</text>
+<text class="mono" x="18" y="98" fill="#8fa3bd" font-size="10.5">ticket check-in · receipts · EN/AR</text>
 <rect x="18" y="126" width="86" height="19" rx="2" fill="#4fc3b8" fill-opacity=".12" stroke="#4fc3b8" stroke-opacity=".45"/>
 <text class="mono" x="61" y="139" text-anchor="middle" fill="#ece7d9" font-size="10.5">TypeScript</text>
 <rect x="110" y="126" width="51" height="19" rx="2" fill="#4fc3b8" fill-opacity=".12" stroke="#4fc3b8" stroke-opacity=".45"/>

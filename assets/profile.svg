@@ -90,7 +90,7 @@
 </g>
 <path class="lead" style="animation-delay:2.58s" d="M878 148 L900 148 L930 140" fill="none" stroke="#4fc3b8" stroke-opacity=".8" stroke-width="1"/>
 <circle class="fade" style="animation-delay:2.58s" cx="878" cy="148" r="2" fill="#4fc3b8"/>
-<text class="mono fade" style="animation-delay:2.88s" x="936" y="143" fill="#8fa3bd" font-size="11">React · Next.js · TypeScript</text>
+<text class="mono fade" style="animation-delay:2.88s" x="936" y="143" fill="#8fa3bd" font-size="11">React · Next.js · Three.js · TS</text>
 <g class="drop" style="animation-delay:2.36s">
 <polygon points="642,200 760,236 760,248 642,212" fill="#0d1c31" stroke="#ece7d9" stroke-opacity=".5" stroke-width="1"/>
 <polygon points="878,200 760,236 760,248 878,212" fill="#0a1527" stroke="#ece7d9" stroke-opacity=".5" stroke-width="1"/>
@@ -100,7 +100,7 @@
 </g>
 <path class="lead" style="animation-delay:2.86s" d="M878 200 L900 200 L930 192" fill="none" stroke="#4fc3b8" stroke-opacity=".8" stroke-width="1"/>
 <circle class="fade" style="animation-delay:2.86s" cx="878" cy="200" r="2" fill="#4fc3b8"/>
-<text class="mono fade" style="animation-delay:3.16s" x="936" y="195" fill="#8fa3bd" font-size="11">Node.js · ASP.NET Core · Flask</text>
+<text class="mono fade" style="animation-delay:3.16s" x="936" y="195" fill="#8fa3bd" font-size="11">Node.js · .NET · Flask · Hono</text>
 <g class="drop" style="animation-delay:2.64s">
 <polygon points="642,252 760,288 760,300 642,264" fill="#0d1c31" stroke="#ece7d9" stroke-opacity=".5" stroke-width="1"/>
 <polygon points="878,252 760,288 760,300 878,264" fill="#0a1527" stroke="#ece7d9" stroke-opacity=".5" stroke-width="1"/>
@@ -110,7 +110,7 @@
 </g>
 <path class="lead" style="animation-delay:3.14s" d="M878 252 L900 252 L930 244" fill="none" stroke="#4fc3b8" stroke-opacity=".8" stroke-width="1"/>
 <circle class="fade" style="animation-delay:3.14s" cx="878" cy="252" r="2" fill="#4fc3b8"/>
-<text class="mono fade" style="animation-delay:3.44s" x="936" y="247" fill="#8fa3bd" font-size="11">PostgreSQL · Redis · SQLite · Supabase</text>
+<text class="mono fade" style="animation-delay:3.44s" x="936" y="247" fill="#8fa3bd" font-size="11">PostgreSQL · Redis · SQLite</text>
 <g class="drop" style="animation-delay:2.92s">
 <polygon points="642,304 760,340 760,352 642,316" fill="#0d1c31" stroke="#ece7d9" stroke-opacity=".5" stroke-width="1"/>
 <polygon points="878,304 760,340 760,352 878,316" fill="#0a1527" stroke="#ece7d9" stroke-opacity=".5" stroke-width="1"/>

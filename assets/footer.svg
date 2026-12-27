@@ -37,8 +37,8 @@
     <rect class="sweep" x="0" y="0" width="80" height="110" fill="#ffffff" fill-opacity="0.025"/>
 <use href="#fp" class="draw" fill="none" stroke="#4fc3b8" stroke-opacity=".7" stroke-width="1.2"/>
 <circle r="3" fill="#d9a441" filter="url(#glow)"><animateMotion dur="7s" begin="1.5s" repeatCount="indefinite"><mpath href="#fp"/></animateMotion></circle>
-<rect x="420" y="40" width="360" height="32" fill="#0d1c31"/>
+<rect x="328" y="40" width="544" height="32" fill="#0d1c31"/>
 <text class="mono fade" style="animation-delay:.8s" x="600" y="61" text-anchor="middle" fill="#ece7d9" font-size="12.5" letter-spacing="3">END OF DRAWING SET · NEXT REVISION IN PROGRESS</text>
-<text class="mono fade" style="animation-delay:1.2s" x="60" y="92" fill="#8fa3bd" font-size="10" letter-spacing="1.5">DRAWN IN ABU DHABI</text>
-<text class="mono fade" style="animation-delay:1.2s" x="1140" y="92" text-anchor="end" fill="#8fa3bd" font-size="10" letter-spacing="1.5">github.com/UchihaShaco · REV 2026.10</text>
+<text class="mono fade" style="animation-delay:1.2s" x="60" y="84" fill="#8fa3bd" font-size="10" letter-spacing="1.5">DRAWN IN ABU DHABI</text>
+<text class="mono fade" style="animation-delay:1.2s" x="1140" y="84" text-anchor="end" fill="#8fa3bd" font-size="10" letter-spacing="1.5">github.com/UchihaShaco · REV 2026.12</text>
 </g></svg>

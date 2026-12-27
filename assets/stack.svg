@@ -114,6 +114,7 @@
 <g class="fade" style="animation-delay:0.85s">
 <rect x="334" y="263" width="3" height="10" fill="#d9a441" fill-opacity=".9"/>
 <text class="mono" x="346" y="272" fill="#ece7d9" font-size="13.5" font-weight="600">JavaScript (ESM)</text>
+<text class="mono" x="346" y="287" fill="#8fa3bd" font-size="10.5">Three.js, browser games</text>
 </g>
 <line x1="334" y1="296" x2="582" y2="296" stroke="#7aa0cf" stroke-opacity=".18" stroke-width="1"/>
 <g class="fade" style="animation-delay:0.92s">
@@ -154,8 +155,8 @@
 <line x1="334" y1="536" x2="582" y2="536" stroke="#7aa0cf" stroke-opacity=".18" stroke-width="1"/>
 <g class="fade" style="animation-delay:1.34s">
 <rect x="334" y="543" width="3" height="10" fill="#d9a441" fill-opacity=".9"/>
-<text class="mono" x="346" y="552" fill="#ece7d9" font-size="13.5" font-weight="600">Barcode &amp; PDF</text>
-<text class="mono" x="346" y="567" fill="#8fa3bd" font-size="10.5">zxing, BarcodeDetector, pdf.js</text>
+<text class="mono" x="346" y="552" fill="#ece7d9" font-size="13.5" font-weight="600">Barcodes, PDFs &amp; OCR</text>
+<text class="mono" x="346" y="567" fill="#8fa3bd" font-size="10.5">ZXing, PDF.js, Tesseract.js</text>
 </g>
 <line x1="334" y1="576" x2="582" y2="576" stroke="#7aa0cf" stroke-opacity=".18" stroke-width="1"/>
 <rect class="scan" style="--h:376px; animation-delay:0.83s" x="334" y="206" width="248" height="18" fill="#4fc3b8" fill-opacity=".10"/>
@@ -167,8 +168,8 @@
 <line class="trace" x1="608" y1="203.6" x2="856" y2="203.6" stroke="#d9a441" stroke-opacity=".55" stroke-width="1.2"/>
 <g class="fade" style="animation-delay:0.96s">
 <rect x="608" y="223" width="3" height="10" fill="#d9a441" fill-opacity=".9"/>
-<text class="mono" x="620" y="232" fill="#ece7d9" font-size="13.5" font-weight="600">Node.js · Express</text>
-<text class="mono" x="620" y="247" fill="#8fa3bd" font-size="10.5">REST APIs</text>
+<text class="mono" x="620" y="232" fill="#ece7d9" font-size="13.5" font-weight="600">Node.js · Express · Hono</text>
+<text class="mono" x="620" y="247" fill="#8fa3bd" font-size="10.5">REST APIs, schema validation</text>
 </g>
 <line x1="608" y1="256" x2="856" y2="256" stroke="#7aa0cf" stroke-opacity=".18" stroke-width="1"/>
 <g class="fade" style="animation-delay:1.03s">
@@ -258,13 +259,13 @@
 <g class="fade" style="animation-delay:1.49s">
 <rect x="882" y="423" width="3" height="10" fill="#d9a441" fill-opacity=".9"/>
 <text class="mono" x="894" y="432" fill="#ece7d9" font-size="13.5" font-weight="600">Playwright · Puppeteer</text>
-<text class="mono" x="894" y="447" fill="#8fa3bd" font-size="10.5">E2E, axe a11y</text>
+<text class="mono" x="894" y="447" fill="#8fa3bd" font-size="10.5">E2E, axe, browser automation</text>
 </g>
 <line x1="882" y1="456" x2="1130" y2="456" stroke="#7aa0cf" stroke-opacity=".18" stroke-width="1"/>
 <g class="fade" style="animation-delay:1.56s">
 <rect x="882" y="463" width="3" height="10" fill="#d9a441" fill-opacity=".9"/>
-<text class="mono" x="894" y="472" fill="#ece7d9" font-size="13.5" font-weight="600">Vitest · xunit</text>
-<text class="mono" x="894" y="487" fill="#8fa3bd" font-size="10.5">node:test</text>
+<text class="mono" x="894" y="472" fill="#ece7d9" font-size="13.5" font-weight="600">Vitest · xUnit</text>
+<text class="mono" x="894" y="487" fill="#8fa3bd" font-size="10.5">node:test, pytest</text>
 </g>
 <line x1="882" y1="496" x2="1130" y2="496" stroke="#7aa0cf" stroke-opacity=".18" stroke-width="1"/>
 <g class="fade" style="animation-delay:1.63s">

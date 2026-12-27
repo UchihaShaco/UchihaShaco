@@ -14,8 +14,8 @@
 <g class="rise">
 <text class="mono" x="18" y="30" fill="#d9a441" font-size="9.5" letter-spacing="2.5">PUBLIC BUILD</text>
 <text class="sans" x="18" y="58" fill="#ece7d9" font-size="16.5" font-weight="700">Tinyshell</text>
-<text class="mono" x="18" y="82" fill="#8fa3bd" font-size="10.5">POSIX shell: pipes, redirections,</text>
-<text class="mono" x="18" y="98" fill="#8fa3bd" font-size="10.5">heredocs, signals, readline</text>
+<text class="mono" x="18" y="82" fill="#8fa3bd" font-size="10.5">Unix shell · pipes · redirections</text>
+<text class="mono" x="18" y="98" fill="#8fa3bd" font-size="10.5">heredocs · signals · readline</text>
 <rect x="18" y="126" width="23" height="19" rx="2" fill="#4fc3b8" fill-opacity=".12" stroke="#4fc3b8" stroke-opacity=".45"/>
 <text class="mono" x="30" y="139" text-anchor="middle" fill="#ece7d9" font-size="10.5">C</text>
 <rect x="47" y="126" width="72" height="19" rx="2" fill="#4fc3b8" fill-opacity=".12" stroke="#4fc3b8" stroke-opacity=".45"/>
